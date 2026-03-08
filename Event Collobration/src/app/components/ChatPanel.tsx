@@ -20,6 +20,7 @@ export const ChatPanel = ({ event }: ChatPanelProps) => {
   const scrollRef = useRef<HTMLDivElement>(null);
 
   // Auto scroll to bottom when new messages arrive
+  // Auto Scroll
   useEffect(() => {
     if (scrollRef.current) {
       scrollRef.current.scrollIntoView({ behavior: 'smooth' });
